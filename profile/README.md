@@ -1,6 +1,6 @@
 # Nightloom Development
 
-We build web products, backends and on-chain programs, mostly in TypeScript and Rust. We also enter a lot of hackathons, and most of the public code here started at one. Everything below has a live version you can open, except ISY, which we have closed.
+We build web products, backends and on-chain programs, mostly in TypeScript and Rust. Most client work is private; this org holds our public prototypes and open-source tools. Everything below has a live version you can open, except ISY, which we have closed.
 
 ## Connect Anything
 
@@ -22,7 +22,7 @@ The model only suggests findings. Ordinary code decides which of them are strong
 
 We ran it as a hosted service until December 2026. The service is closed, but [the code is open under MIT](https://github.com/nightloom-dev/ISY-app) and runs on your own server.
 
-## More hackathon projects
+## Selected builds
 
 <table>
 <tr>
@@ -30,13 +30,13 @@ We ran it as a hosted service until December 2026. The service is closed, but [t
 <a href="https://crossfeed-three.vercel.app"><img src="https://raw.githubusercontent.com/nightloom-dev/Crossfeed/main/docs/screenshots/home.png" alt="Crossfeed home page" width="100%"></a>
 <p><b><a href="https://github.com/nightloom-dev/Crossfeed">Crossfeed</a></b><br>
 A hedged position can be healthy as a whole and still get liquidated on one side. This Solana program holds both sides and moves USDC between them in one transaction. Live on mainnet, not audited.</p>
-<p><i>Solana Perps and Prediction Markets hackathon</i></p>
+
 </td>
 <td width="50%" valign="top">
 <a href="https://framemesh.nightloom-dev.com"><img src="https://raw.githubusercontent.com/nightloom-dev/framemesh/main/docs/assets/landing.png" alt="FrameMesh home page" width="100%"></a>
 <p><b><a href="https://github.com/nightloom-dev/framemesh">FrameMesh</a></b><br>
 Blender rendering where every frame is a separate payment. The frame arrives encrypted and paying for it reveals the key, so a bad worker can cost you one frame at most. Runs on testnet, with our own workers for now.</p>
-<p><i>Fiber Network hackathon</i></p>
+
 </td>
 </tr>
 <tr>
@@ -44,13 +44,13 @@ Blender rendering where every frame is a separate payment. The frame arrives enc
 <a href="https://scry-rouge.vercel.app"><img src="https://raw.githubusercontent.com/nightloom-dev/scry/main/docs/screenshots/landing-hero.png" alt="SCRY home page" width="100%"></a>
 <p><b><a href="https://github.com/nightloom-dev/scry">SCRY</a></b><br>
 An Android app that checks Solana tokens. Select an address or a ticker in Telegram or X, and in a few seconds you see whether it looks clean or dangerous, and why.</p>
-<p><i>CoinGecko x Superteam hackathon</i></p>
+
 </td>
 <td width="50%" valign="top">
 <a href="https://cordon-web-beryl.vercel.app"><img src="https://raw.githubusercontent.com/nightloom-dev/Cordon/main/docs/screenshots/landing.png" alt="Cordon home page" width="100%"></a>
 <p><b><a href="https://github.com/nightloom-dev/Cordon">Cordon</a></b><br>
 Spending limits for AI agents. A payment needs two signatures: the agent has one key, and the co-signer adds the second only within limits you set. A stolen agent key moves nothing. Runs on testnet.</p>
-<p><i>Concordium Trusted Agents hackathon</i></p>
+
 </td>
 </tr>
 </table>
